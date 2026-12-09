@@ -23,4 +23,4 @@ export function Effects(props: { sourceId: string }) {
             {props.sourceId}: {lastMessage}
         </div>
     );
-}
+} 
